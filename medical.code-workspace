@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "medical",
+			"path": "."
+		},
+		{
+			"name": "Iconly",
+			"path": "../../Downloads/Medical/Iconly"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "medical"
+	}
+}
